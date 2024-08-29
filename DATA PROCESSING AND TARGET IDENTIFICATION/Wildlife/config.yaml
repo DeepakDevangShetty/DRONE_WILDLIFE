@@ -7,3 +7,4 @@
   # Classes (80 COCO classes)
   names:
     0: deer
+    1: ELEHANT
