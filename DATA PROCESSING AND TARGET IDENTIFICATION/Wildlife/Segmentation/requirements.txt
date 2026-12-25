@@ -1,0 +1,8 @@
+# Ultralytics requirements
+# Usage: pip install -r requirements.txt
+
+# Base ----------------------------------------
+opencv-python==4.8.0
+ultralytics==8.0.20
+RPi.GPIO==0.7.1
+numpy==1.24.4

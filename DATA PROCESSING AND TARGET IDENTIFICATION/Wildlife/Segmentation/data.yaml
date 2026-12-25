@@ -1,0 +1,6 @@
+train: /content/drive/MyDrive/Segmentation/test/images
+val: /content/drive/MyDrive/Segmentation/train/images
+test: /content/drive/MyDrive/Segmentation/valid/images
+
+nc: 1
+names: ['elephant']
