@@ -44,3 +44,13 @@ The dashboard is partly a mock-up. The counting page shows fixed sample numbers,
 ## Next steps
 
 Check the split in `Segmentation/data.yaml`, where `train` points to the test images, `val` to the training images and `test` to the validation images. Then retrain, validate weights against real measurements, and replace the hard coded paths.
+
+## Pictures
+
+Predictions from the segmentation model on a validation batch. The overlapping boxes and repeated low confidence guesses show how far it still has to go.
+
+![Segmentation predictions on validation images](DATA%20PROCESSING%20AND%20TARGET%20IDENTIFICATION/Wildlife/Segmentation/runs/train1/val_batch0_pred.jpg)
+
+Loss and accuracy over the 100 training epochs.
+
+![Training curves for the segmentation model](DATA%20PROCESSING%20AND%20TARGET%20IDENTIFICATION/Wildlife/Segmentation/runs/train1/results.png)
